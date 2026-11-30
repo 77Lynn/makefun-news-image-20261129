@@ -9,8 +9,8 @@ infographic summarising the verified world news of **Sunday, 29 November 2026**.
 ## Files
 
 - `main.py` — the entry program (repository root). Depends only on
- **Pillow + the Python standard library**; no network access; no
- randomness or timestamps, so repeated runs are byte-identical.
+  **Pillow + the Python standard library**; no network access; no
+  randomness or timestamps, so repeated runs are byte-identical.
 - `output/entry.png` — the generated entry image.
 
 ## Run
@@ -23,7 +23,7 @@ python3 main.py
 Output location, in priority order:
 
 1. `$OUTPUT_DIR/entry.png` (or `$ENTRY_OUTPUT_DIR/entry.png`) if set —
- e.g. `OUTPUT_DIR=/output python3 main.py` writes `/output/entry.png`.
+   e.g. `OUTPUT_DIR=/output python3 main.py` writes `/output/entry.png`.
 2. `/output/entry.png` if `/output` already exists.
 3. `./output/entry.png` next to `main.py` otherwise (local runs).
 
